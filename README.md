@@ -43,6 +43,8 @@ winget install 2dust.v2rayN
 winget install -e --id WireGuard.WireGuard
 winget install -e --id CrystalDewWorld.CrystalDiskMark
 winget install -e --id CPUID.CPU-Z
+winget install --id Gyan.FFmpeg -e
+winget install -e --id yt-dlp.yt-dlp
 
 winget install KDE.KDEConnect
 winget install -e --id CrystalDewWorld.CrystalDiskInfo
