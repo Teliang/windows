@@ -54,7 +54,11 @@ winget install -e --id Valve.Steam
 
 wsl --install
 winget install Docker.DockerDesktop
+
+# install in user space
+winget install --id Google.PlatformTools
 ```
+
 
 ## config
 ```
