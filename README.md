@@ -9,6 +9,13 @@ https://github.com/microsoft/winget-cli
 
 ```
 winget install -e --id Microsoft.WindowsTerminal
+
+winget install -e --id Valve.Steam
+# winget install -e --id Kingsoft.WPSOffice
+wsl --install
+winget install Docker.DockerDesktop
+
+
 winget install Rufus.Rufus
 winget install uutils.coreutils
 winget install Alacritty.Alacritty
@@ -39,24 +46,20 @@ winget install Telerik.Fiddler.Classic
 winget install -e --id Atlassian.Sourcetree
 winget install Nextcloud.NextcloudDesktop
 
-winget install 2dust.v2rayN
 winget install -e --id WireGuard.WireGuard
 winget install -e --id CrystalDewWorld.CrystalDiskMark
 winget install -e --id CPUID.CPU-Z
-winget install --id Gyan.FFmpeg -e
-winget install -e --id yt-dlp.yt-dlp
 
 winget install KDE.KDEConnect
 winget install -e --id CrystalDewWorld.CrystalDiskInfo
-winget install -e --id Valve.Steam
 
-# winget install -e --id Kingsoft.WPSOffice
 
-wsl --install
-winget install Docker.DockerDesktop
-
-# install in user space
+# install in user scope
 winget install --id Google.PlatformTools
+winget install 2dust.v2rayN
+winget install --id Gyan.FFmpeg -e
+winget install -e --id yt-dlp.yt-dlp
+
 ```
 
 
