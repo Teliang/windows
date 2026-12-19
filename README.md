@@ -17,7 +17,7 @@ winget install Docker.DockerDesktop
 
 
 winget install Rufus.Rufus
-winget install uutils.coreutils
+winget install Microsoft.Coreutils
 winget install Alacritty.Alacritty
 winget install shinchiro.mpv
 winget install Microsoft.VisualStudioCode
