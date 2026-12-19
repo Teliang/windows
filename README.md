@@ -61,7 +61,13 @@ winget install --id Gyan.FFmpeg -e
 winget install -e --id yt-dlp.yt-dlp
 
 ```
-
+## developer
+```
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+scoop install main/maven
+scoop install gradle
+```
 
 ## config
 ```
