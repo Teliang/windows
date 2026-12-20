@@ -16,6 +16,7 @@ wsl --install
 winget install Docker.DockerDesktop
 
 
+winget install -e --id Anki.Anki
 winget install Rufus.Rufus
 winget install Microsoft.Coreutils
 winget install Alacritty.Alacritty
